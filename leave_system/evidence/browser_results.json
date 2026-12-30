@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-24T06:53:36.904Z",
+  "browser": "159.0.4402.78",
+  "result": "PASS",
+  "flow": "员工登录 → 提交2天年假 → 主管审批 → HR导出CSV",
+  "checks": [
+    "页面显示已通过",
+    "CSV包含已通过记录",
+    "CSV不含请假原因"
+  ],
+  "screenshots": [
+    "employee.png",
+    "manager.png",
+    "hr.png"
+  ]
+}

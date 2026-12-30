@@ -1,0 +1,182 @@
+{
+  "time": "2026-12-24T14:46:48.437583+08:00",
+  "python": "3.12.16",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "sqlite": "3.55.0",
+  "elapsed_seconds": 2.003,
+  "tests": 34,
+  "failures": 0,
+  "errors": 0,
+  "cases": [
+    {
+      "id": "test_01_login",
+      "description": "正确密码登录",
+      "result": "PASS"
+    },
+    {
+      "id": "test_02_wrong_password",
+      "description": "错误密码被拒绝",
+      "result": "PASS"
+    },
+    {
+      "id": "test_03_submit_days",
+      "description": "正常申请，含首尾共2天",
+      "result": "PASS"
+    },
+    {
+      "id": "test_04_invalid_date",
+      "description": "不存在的日期被拒绝",
+      "result": "PASS"
+    },
+    {
+      "id": "test_05_reversed_date",
+      "description": "结束早于开始被拒绝",
+      "result": "PASS"
+    },
+    {
+      "id": "test_06_single_day",
+      "description": "同日申请计1天",
+      "result": "PASS"
+    },
+    {
+      "id": "test_07_max_30",
+      "description": "30天可提交，31天被拒绝",
+      "result": "PASS"
+    },
+    {
+      "id": "test_08_cross_year",
+      "description": "跨年须拆分",
+      "result": "PASS"
+    },
+    {
+      "id": "test_09_reason_boundaries",
+      "description": "空白和201字拒绝，200字接受",
+      "result": "PASS"
+    },
+    {
+      "id": "test_10_overlap",
+      "description": "交叉日期及相同端点被拒绝",
+      "result": "PASS"
+    },
+    {
+      "id": "test_11_adjacent",
+      "description": "不重叠相邻日期可提交",
+      "result": "PASS"
+    },
+    {
+      "id": "test_12_quota",
+      "description": "年假10天接受，再申请1天拒绝",
+      "result": "PASS"
+    },
+    {
+      "id": "test_13_cancel_release",
+      "description": "撤销释放年假额度及日期占用",
+      "result": "PASS"
+    },
+    {
+      "id": "test_14_reject_release",
+      "description": "驳回释放额度",
+      "result": "PASS"
+    },
+    {
+      "id": "test_15_approve",
+      "description": "同部门主管审批成功",
+      "result": "PASS"
+    },
+    {
+      "id": "test_16_cross_department",
+      "description": "跨部门主管不能审批",
+      "result": "PASS"
+    },
+    {
+      "id": "test_17_hr_approve",
+      "description": "HR可审批其他部门",
+      "result": "PASS"
+    },
+    {
+      "id": "test_18_self_approval",
+      "description": "员工不能审批本人申请",
+      "result": "PASS"
+    },
+    {
+      "id": "test_19_other_cancel",
+      "description": "不能撤销他人申请",
+      "result": "PASS"
+    },
+    {
+      "id": "test_20_repeat",
+      "description": "重复审批及审批后撤销均拒绝",
+      "result": "PASS"
+    },
+    {
+      "id": "test_21_reject_comment",
+      "description": "驳回意见不可为空",
+      "result": "PASS"
+    },
+    {
+      "id": "test_22_visibility",
+      "description": "员工、主管、HR查询范围正确",
+      "result": "PASS"
+    },
+    {
+      "id": "test_23_csv",
+      "description": "导出权限、编码与敏感字段检查",
+      "result": "PASS"
+    },
+    {
+      "id": "test_24_audit",
+      "description": "成功操作留痕，失败操作不写入",
+      "result": "PASS"
+    },
+    {
+      "id": "test_25_persistence",
+      "description": "重建服务对象后记录仍存在",
+      "result": "PASS"
+    },
+    {
+      "id": "test_26_concurrent",
+      "description": "并发审批仅一次成功",
+      "result": "PASS"
+    },
+    {
+      "id": "test_27_web_login",
+      "description": "登录重定向、会话及退出",
+      "result": "PASS"
+    },
+    {
+      "id": "test_28_unauthenticated",
+      "description": "未登录不能访问数据",
+      "result": "PASS"
+    },
+    {
+      "id": "test_29_csrf",
+      "description": "无令牌的提交被拒绝",
+      "result": "PASS"
+    },
+    {
+      "id": "test_30_web_flow_escape",
+      "description": "完整Web提交审批且原因按文本转义",
+      "result": "PASS"
+    },
+    {
+      "id": "test_31_expired",
+      "description": "过期会话不能访问",
+      "result": "PASS"
+    },
+    {
+      "id": "test_32_invalid_kind_and_role",
+      "description": "未知假别及非员工提交被拒绝",
+      "result": "PASS"
+    },
+    {
+      "id": "test_33_missing_and_invalid_action",
+      "description": "不存在记录及未知状态被拒绝",
+      "result": "PASS"
+    },
+    {
+      "id": "test_34_quota_by_year",
+      "description": "不同年度额度独立计算",
+      "result": "PASS"
+    }
+  ]
+}
